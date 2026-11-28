@@ -1,0 +1,6 @@
+build/
+t/
+mc/
+icon_full.png
+icon_mac.png
+.DS_Store

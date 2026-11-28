@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BMI Calculator</title>
+<meta name="description" content="Body mass index calculator in US and metric units, with WHO adult categories and CDC percentiles for ages 2–19">
+<meta name="theme-color" content="#2D5D8A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BMI">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon-192.png" alt="" class="logo">
+  <h1>BMI Calculator</h1>
+  <button id="installBtn" hidden>Install app</button>
+</header>
+<main>
+<div class="layout">
+<section class="card" id="inputs">
+  <div class="seg" id="units"><button data-u="us">US units</button><button data-u="metric">Metric units</button></div>
+  <label>Age <span><input data-k="age" value="25"><em>years (2–120)</em></span></label>
+  <label>Sex <span class="seg small" id="sex"><button data-s="male">Male</button><button data-s="female">Female</button></span></label>
+  <label class="us">Height <span><input data-k="ft" value="5" class="short"><em class="u">ft</em><input data-k="inch" value="10" class="short"><em class="u">in</em></span></label>
+  <label class="us">Weight <span><input data-k="lb" value="160"><em>lb</em></span></label>
+  <label class="metric">Height <span><input data-k="cm" value="180"><em>cm</em></span></label>
+  <label class="metric">Weight <span><input data-k="kg" value="65"><em>kg</em></span></label>
+  <p class="hint">BMI is a screening measure, not a diagnosis. It does not distinguish fat from muscle and is less reliable in athletes, pregnancy and older adults. Discuss your weight and health with a healthcare professional.</p>
+</section>
+<section class="card" id="result"></section>
+</div>
+</main>
+<script src="cdc.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

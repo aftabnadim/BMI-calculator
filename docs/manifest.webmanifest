@@ -1,0 +1,15 @@
+{
+  "name": "BMI Calculator",
+  "short_name": "BMI",
+  "description": "Body mass index in US and metric units, with WHO adult categories and CDC percentiles for ages 2–19",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5F8",
+  "theme_color": "#2D5D8A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
