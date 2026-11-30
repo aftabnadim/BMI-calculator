@@ -60,3 +60,11 @@ Worked examples (also unit tests): 180 cm and 65 kg gives BMI 20.1, Normal, heal
 To try the web app locally, run `python3 -m http.server -d docs` and open http://localhost:8000. After changing a file in `docs/`, bump `VERSION` in `docs/sw.js` so installed copies update. When changing a formula, edit both `Sources/Logic.swift` and `docs/logic.js` and run both test suites.
 
 The layout follows the public calculator.net BMI calculator; this is an independent implementation and is not affiliated with calculator.net.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Copyright (c) 2026 Aftab Nadeem.
+
+The BMI-for-age LMS reference data ([`data/bmiagerev.csv`](data/bmiagerev.csv)) are from the
+[CDC 2000 Growth Charts](https://www.cdc.gov/growthcharts/) (U.S. Centers for Disease Control and Prevention),
+a public-domain U.S. government work.
